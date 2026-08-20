@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
+@import 'driver.js/dist/driver.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: 'Pretendard', 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --driver-popover-font-family: var(--font-sans);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #18181b;
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.7;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4d4d8;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1aa;
+}
+
+/* Driver.js Custom Styling to Match Driver.js official popovers */
+.driver-popover {
+  background-color: #ffffff !important;
+  color: #18181b !important;
+  border-radius: 12px !important;
+  border: 1px solid #e4e4e7 !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1) !important;
+  padding: 18px 20px !important;
+  max-width: 340px !important;
+  font-family: var(--font-sans) !important;
+}
+
+.driver-popover-title {
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  color: #09090b !important;
+  margin-bottom: 6px !important;
+  letter-spacing: -0.01em !important;
+}
+
+.driver-popover-description {
+  font-size: 14px !important;
+  color: #52525b !important;
+  line-height: 1.55 !important;
+  margin-bottom: 14px !important;
+}
+
+.driver-popover-footer {
+  margin-top: 14px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+}
+
+.driver-popover-progress-text {
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  color: #71717a !important;
+}
+
+.driver-popover-footer-btn {
+  background-color: #18181b !important;
+  color: #ffffff !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  padding: 6px 12px !important;
+  border-radius: 6px !important;
+  border: none !important;
+  cursor: pointer !important;
+  transition: all 0.15s ease !important;
+}
+
+.driver-popover-footer-btn:hover {
+  background-color: #27272a !important;
+}
+
+.driver-popover-btn-disabled {
+  opacity: 0.4 !important;
+  cursor: not-allowed !important;
+}
+
+.driver-popover-close-btn {
+  color: #71717a !important;
+  transition: color 0.15s ease !important;
+}
+
+.driver-popover-close-btn:hover {
+  color: #18181b !important;
+}
+
+/* Code block typography */
+pre, code, kbd, samp {
+  font-family: var(--font-mono);
+}
+
+/* Inline code tag */
+:not(pre) > code {
+  font-size: 0.875em;
+  color: #09090b;
+  background-color: #f4f4f5;
+  padding: 0.2em 0.4em;
+  border-radius: 5px;
+  border: 1px solid #e4e4e7;
+  font-weight: 500;
+}
