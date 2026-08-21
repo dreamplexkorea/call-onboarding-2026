@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
-import { TocHeading } from '@/data/docs';
+import { TocHeading } from '@/data/types';
 import { AlignLeft, ArrowUp } from 'lucide-react';
 
 interface TableOfContentsProps {
@@ -59,7 +59,7 @@ export function TableOfContents({ headings }: TableOfContentsProps) {
       <div className="sticky top-20 max-h-[calc(100vh-5.5rem)] overflow-y-auto">
         <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-zinc-900 mb-3">
           <AlignLeft className="h-3.5 w-3.5 text-zinc-500" />
-          <span>On this page</span>
+          <span>이 페이지</span>
         </div>
         <ul className="space-y-2 text-sm border-l border-zinc-200 pl-3">
           {headings.map((heading) => {

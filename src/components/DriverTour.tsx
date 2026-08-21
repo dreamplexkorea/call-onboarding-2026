@@ -44,7 +44,7 @@ export function startDreamplexTour() {
         element: '#tour-sidebar',
         popover: {
           title: '메뉴 구성',
-          description: "처음이면 '시작하기'부터 순서대로, 전화가 울리면 '질문 유형별 응대'로 바로 가세요.",
+          description: "벨이 울리면 '실전 데스크'의 3초 치트시트부터. 공부할 때는 맨 아래 '훈련'으로 가세요.",
           side: 'right',
           align: 'start',
         },

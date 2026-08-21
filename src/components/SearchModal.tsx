@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
-import { DOCS_DATA, DocItem } from '@/data/docs';
+import { DOCS_DATA } from '@/data/docs';
 import { Search, FileText, ChevronRight, X } from 'lucide-react';
 
 interface SearchModalProps {
@@ -58,7 +58,7 @@ export function SearchModal({ isOpen, onClose, onSelectDoc }: SearchModalProps) 
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="가이드, 환경설정, 사내 룰 검색..."
+            placeholder="단가, S2B, 클레임, 생기부..."
             className="w-full text-base text-zinc-900 placeholder:text-zinc-400 focus:outline-none"
             autoFocus
           />
